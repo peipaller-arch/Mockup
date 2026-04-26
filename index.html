@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTC Functional Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">Pateros Technological College - Admissions 2026</div>
+
+    <div class="container">
+        <form id="regForm">
+            <h2>Online Enrollment Form</h2>
+            
+            <div class="form-group">
+                <label>Full Name</label>
+                <div class="grid-2">
+                    <input type="text" id="fn" placeholder="First Name" required>
+                    <input type="text" id="ln" placeholder="Last Name" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="grid-3">
+                    <div>
+                        <label>Birth Date</label>
+                        <input type="date" id="dob" required>
+                    </div>
+                    <div>
+                        <label>Age</label>
+                        <input type="number" id="age" min="15" max="100" placeholder="0" required>
+                    </div>
+                    <div>
+                        <label>Gender</label>
+                        <select id="gender" required>
+                            <option value="">Select</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="student@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Course Program</label>
+                <select id="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="BSIT">BS Information Technology</option>
+                    <option value="BSBA">BS Business Administration</option>
+                    <option value="BSOA">BS Office Administration</option>
+                </select>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit Application</button>
+        </form>
+
+        <div id="resultBox" class="hidden">
+            <div class="success-banner">Submission Successful!</div>
+            <h3>Registration Summary</h3>
+            <div class="summary-content">
+                <p><strong>Student ID:</strong> <span id="resID"></span></p>
+                <p><strong>Name:</strong> <span id="resName"></span></p>
+                <p><strong>Profile:</strong> <span id="resProfile"></span></p>
+                <p><strong>Program:</strong> <span id="resCourse"></span></p>
+            </div>
+            <button onclick="location.reload()" style="margin-top:20px;">Register Another Student</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
